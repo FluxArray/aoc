@@ -86,7 +86,7 @@ void solve() {
         if (freq[i] > 0) { items.eb(freq[i], i); }
     }
 
-    SORT(items);
+    RSORT(items);
     cout << items[0].se << ' ' << items[1].se << ' ' << items[2].se << '\n';
 }
 
