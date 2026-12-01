@@ -1,6 +1,5 @@
-input.txt
-part1
-part2
+sol
+p1
+p2
 *.out
-*.dSYM/
 .DS_Store
